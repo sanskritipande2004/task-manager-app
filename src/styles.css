@@ -1,1 +1,288 @@
-/* You can add global styles to this file, and also import other style files */
+/* Page */
+body {
+  min-height: 100vh;
+  background: #0f172a; /* deep navy */
+  color: white;
+
+  /* subtle pattern effect */
+  background-image: radial-gradient(circle at 20% 20%, #1e293b 0%, transparent 40%),
+                    radial-gradient(circle at 80% 80%, #334155 0%, transparent 40%);
+}
+  
+  /* Title */
+  h1 {
+    text-align: center;
+    margin: 20px 0;
+    color: #333;
+  }
+  
+  /* Header */
+  .header {
+    display: flex;
+    justify-content: flex-end;
+    width: 90%;
+    margin: auto;
+  }
+  
+  /* Add button */
+  .add-btn {
+    background: #2e7d5b;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  /* Container */
+ /* Grid layout: 3 per row */
+ .task-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 90%;
+    margin: 20px auto;
+    align-items: start;
+  }
+  
+  .task-card {
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    height: fit-content;
+  }
+  
+  /* Title */
+  .task-card h3 {
+    margin: 0;
+    color: #333;
+  }
+  
+  /* Description */
+  .task-card p {
+    color: #666;
+    margin: 10px 0;
+  }
+  
+  /* Status */
+  .status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+  }
+  
+  .completed {
+    background: #2e7d5b;
+    color: white;
+  }
+  
+  .pending {
+    background: #f28c28;
+    color: white;
+  }
+  
+  /* Buttons */
+  .actions {
+    margin-top: 15px;
+  }
+  
+  .actions button {
+    margin-right: 5px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  /* Individual buttons */
+  .toggle {
+    background: #f28c28;
+    color: white;
+  }
+  
+  .edit {
+    background: #2f6edb;
+    color: white;
+  }
+  
+  .delete {
+    background: #e53935;
+    color: #ffffff;
+  }
+  /* 👇 Paste everything here */
+.form-container {
+    width: 60%;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  
+  .form-container h2 {
+    margin-bottom: 15px;
+  }
+  
+  .form-container label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  
+  .form-container input,
+  .form-container textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  .form-container button {
+    margin-top: 20px;
+    width: 100%;
+    background: #2f6edb;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+  }
+  /* Header layout */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 20px auto;
+  }
+  
+  /* Left side */
+  .left-actions {
+    display: flex;
+    gap: 10px;
+  }
+  
+  /* Right side */
+  .right-actions {
+    display: flex;
+  }
+  
+  /* Refresh button */
+  .refresh-btn {
+    background: #6c757d;
+    color: white;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+  }
+  
+  .refresh-btn:hover {
+    background: #5a6268;
+    transform: scale(1.05);
+  }
+  
+  /* Add button (slight improvement) */
+  .add-btn {
+    background: #2e7d5b;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  .add-btn:hover {
+    background: #256b4d;
+    transform: scale(1.05);
+  }
+  /* Loader spinner */
+.loader {
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #2e7d5b;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    margin: 20px auto;
+    animation: spin 1s linear infinite;
+  }
+  
+  @keyframes spin {
+    100% { transform: rotate(360deg); }
+  }
+  
+  /* Toast */
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #2e7d5b;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    font-size: 14px;
+    animation: fadeIn 0.3s ease;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+ /* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Background */
+body {
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  min-height: 100vh;
+  color: #333;
+}
+
+/* Glass card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Inputs */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 5px;
+}
